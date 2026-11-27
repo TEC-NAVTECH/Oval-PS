@@ -149,6 +149,11 @@ page 50109 "Project Planning lines"
                         NoOnAfterValidate();
                     end;
                 }
+                field("Planned Delivery Date"; Rec."Planned Delivery Date")
+                {
+                    ToolTip = 'Specifies the date that is planned to deliver the item connected to the job planning line. For a resource, the planned delivery date is the date that the resource performs services with respect to the job.';
+                }
+
                 field("Planning Date"; rec."Planning Date")
                 {
                     ApplicationArea = Jobs;
