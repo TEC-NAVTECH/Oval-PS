@@ -161,6 +161,27 @@ page 50109 "Project Planning lines"
                         PlanningDateOnAfterValidate();
                     end;
                 }
+                field("Line Amount"; Rec."Line Amount")
+                {
+                    ToolTip = 'Specifies the amount that will be posted to the job ledger.';
+                }
+                field("Line Amount (LCY)"; Rec."Line Amount (LCY)")
+                {
+                    ToolTip = 'Specifies the amount in the local currency that will be posted to the job ledger.';
+                }
+                field("Total Cost"; Rec."Total Cost")
+                {
+                    ToolTip = 'Specifies the total cost for the planning line. The total cost is in the job currency, which comes from the Currency Code field in the Job Card.';
+                }
+                field("Total Cost (LCY)"; Rec."Total Cost (LCY)")
+                {
+                    ToolTip = 'Specifies the total cost for the planning line. The amount is in the local currency.';
+                }
+                field("Line Type"; Rec."Line Type")
+                {
+                    ToolTip = 'Specifies the type of planning line.';
+                }
+
                 field("Invoice No."; rec."Invoice No.")
                 {
                     ApplicationArea = All;

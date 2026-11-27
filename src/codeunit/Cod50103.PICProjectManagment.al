@@ -76,6 +76,8 @@ codeunit 50103 "PIC Project Managment"
             repeat
                 ProcessLedgerLine(ProjectLedEnt);
             until ProjectLedEnt.Next() = 0;
+        l_JobRec."PIC Balance Updated" := true;
+        l_JobRec.Modify();
     end;
 
     local procedure ProcessLedgerLine(ProjectLedgerEntry: Record "Job Ledger Entry")

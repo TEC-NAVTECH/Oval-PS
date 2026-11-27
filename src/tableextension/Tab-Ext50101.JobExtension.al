@@ -85,6 +85,12 @@ tableextension 50101 JobExtension extends Job
         //     Caption = 'PIC';
         //     TableRelation = Resource;
         // }
+        field(50115; "PIC Balance Updated"; Boolean)
+        {
+            Caption = 'PIC Balance Updated';
+            DataClassification = CustomerContent;
+            Editable = false;
+        }
     }
 
 

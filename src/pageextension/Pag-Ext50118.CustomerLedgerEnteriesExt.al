@@ -12,6 +12,7 @@ pageextension 50118 CustomerLedgerEnteriesExt extends "Customer Ledger Entries"
             // }
 
         }
+      
         addafter("Due Date")
         {
             field(AuxiliaryIndex1; Rec.AuxiliaryIndex1)

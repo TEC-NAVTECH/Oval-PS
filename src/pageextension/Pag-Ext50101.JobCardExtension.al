@@ -113,6 +113,12 @@ pageextension 50101 JobCardExtension extends "Job Card"
             {
                 ApplicationArea = All;
             }
+            field("PIC Balance Updated"; Rec."PIC Balance Updated")
+            {
+                ApplicationArea = All;
+                ToolTip = 'Specifies the value of the PIC Balance Updated field.', Comment = '%';
+                visible = false; // VJ 23Nov2026
+            }
         }
     }
     actions
